@@ -1,6 +1,8 @@
 # Ocultar dependencias y carpetas de build
 node_modules/
 release/
+/dist/
+/src/bindings/
 
 # Archivos del sistema
 .DS_Store
